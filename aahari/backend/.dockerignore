@@ -1,0 +1,9 @@
+.git
+.env
+vendor
+node_modules
+database/database.sqlite
+storage/logs/*.log
+storage/app/public/uploads
+composer.local.json
+composer.local.lock

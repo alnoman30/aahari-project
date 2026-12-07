@@ -1,6 +1,0 @@
-# Keep Unix line endings so the server scripts run on Render even when
-# the project was uploaded from Windows.
-* text=auto eol=lf
-*.png binary
-*.jpg binary
-*.ico binary
